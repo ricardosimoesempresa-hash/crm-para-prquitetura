@@ -1,4 +1,4 @@
-import { Lead, PortfolioCase, Project } from '../types/aec';
+import type { Lead, PortfolioCase, Project } from '../types/aec.ts';
 
 export const PORTFOLIO_CASES: PortfolioCase[] = [
   {

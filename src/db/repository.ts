@@ -14,7 +14,7 @@ import {
   usuarios,
 } from './schema.ts';
 import { INITIAL_LEADS, INITIAL_PROJECTS } from '../data/initialData.ts';
-import {
+import type {
   AuditCategory,
   DeliverableCategory,
   Lead,
@@ -26,7 +26,7 @@ import {
   TechnicalStageKey,
   TechnicalStageStatus,
 } from '../types/aec.ts';
-import { DbUserProfile, UserRole } from '../middleware/auth.ts';
+import type { DbUserProfile, UserRole } from '../middleware/auth.ts';
 
 let seedPromise: Promise<void> | null = null;
 
